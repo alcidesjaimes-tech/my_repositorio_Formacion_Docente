@@ -4,3 +4,8 @@ Soy un docente de Desarrollo de Software, me gusta programar y aprender cosas nu
 
 Me gusta la configuracion de Base de Datos, y programacion en Python y Java.
 ### Un poco sobre mis pasatiempos
+### Un poco sobre viajes que realizo
+    -Metrocentro
+    -Galerias
+    -Cascadas
+    -Playas
