@@ -9,3 +9,8 @@ Me gusta la configuracion de Base de Datos, y programacion en Python y Java.
     -Galerias
     -Cascadas
     -Playas
+### Tarea que he realizado
+    -Tarea de IA
+    -Tarea de n8n
+    -Tarea de Git
+    
